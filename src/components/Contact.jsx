@@ -65,7 +65,7 @@ const Contact = () => {
               name="from_name"
               placeholder="Nama Lengkap"
               required
-              className="border border-white/20 p-4 rounded-lg bg-white/5 outline-none focus:border-accent transition-all duration-300 font-DMSans"
+              className="border border-white/20 p-4 rounded-2xl bg-white/5 outline-none focus:border-accent transition-all duration-300 font-DMSans"
             />
 
             {/* Input Email (user_email) */}
@@ -74,7 +74,7 @@ const Contact = () => {
               name="user_email"
               placeholder="Alamat Email"
               required
-              className="border border-white/20 p-4 rounded-lg bg-white/5 outline-none focus:border-accent transition-all duration-300 font-DMSans"
+              className="border border-white/20 p-4 rounded-2xl bg-white/5 outline-none focus:border-accent transition-all duration-300 font-DMSans"
             />
 
             {/* Input Pesan (message) */}
@@ -82,7 +82,7 @@ const Contact = () => {
               name="message"
               placeholder="Tulis pesan Anda di sini..."
               required
-              className="border border-white/20 p-4 rounded-lg bg-white/5 outline-none focus:border-accent transition-all duration-300 h-44 resize-none font-DMSans"
+              className="border border-white/20 p-4 rounded-2xl bg-white/5 outline-none focus:border-accent transition-all duration-300 h-44 resize-none font-DMSans"
             ></textarea>
 
             {/* Tombol Kirim */}

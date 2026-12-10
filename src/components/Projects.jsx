@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from "react";
 import { content } from "../Content";
+import { Link } from "react-router-dom";
+import { MdOpenInNew, MdArrowRight } from "react-icons/md";
 
 const Projects = () => {
-  const { Projects } = content;
+  const { Projects: projectsData } = content;
 
   const scrollRef = useRef(null);
   const [activeIndex, setActiveIndex] = useState(0);
@@ -27,7 +29,7 @@ const Projects = () => {
       clearTimeout(timeoutId);
       window.removeEventListener("resize", calculateDots);
     };
-  }, [Projects.project_content]);
+  }, [projectsData.project_content]);
 
   // Handle scroll
   const handleScroll = () => {
@@ -67,11 +69,11 @@ const Projects = () => {
         {/* Judul */}
         <div className="text-center mb-6">
           <h2 className="title" data-aos="fade-down">
-            {Projects.title}
+            {projectsData.title}
           </h2>
 
           <h4 className="subtitle" data-aos="fade-down">
-            {Projects.subtitle}
+            {projectsData.subtitle}
           </h4>
         </div>
 
@@ -81,14 +83,9 @@ const Projects = () => {
           onScroll={handleScroll}
           className="flex gap-6 overflow-x-auto pb-4 snap-x snap-mandatory [&::-webkit-scrollbar]:hidden [-ms-overflow-style:'none'] [scrollbar-width:'none']"
         >
-          {Projects.project_content.map((item, i) => (
-            <a
+          {projectsData.project_content.map((item, i) => (
+            <div
               key={i}
-              href={item.link}
-              target="_blank"
-              rel="noopener noreferrer"
-              data-aos="fade-up"
-              data-aos-delay={i * 200}
               className="group shrink-0 w-[85vw] sm:w-[350px] lg:w-[calc(33.333%-1rem)] snap-start rounded-2xl border border-slate-200 bg-white p-5 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:shadow-xl"
             >
               {/* Gambar */}
@@ -124,20 +121,29 @@ const Projects = () => {
                   </div>
                 )}
 
-                {/* Footer */}
-                <div
-                  className={`flex items-center justify-between border-t border-slate-100 pt-4 font-Poppins text-sm font-bold text-dark_primary ${
-                    !item.tags?.length ? "mt-auto" : ""
-                  }`}
-                >
-                  <span>View Project</span>
-
-                  <span className="transition-transform duration-300 group-hover:translate-x-2">
-                    →
-                  </span>
+                {/* Tombol Aksi */}
+                <div className="mt-auto pt-4 w-full flex flex-row justify-between items-center gap-3 px-3">
+                  {item.link ? (
+                    <a
+                      href={item.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-2 px-5 py-2.5 rounded-2xl border border-dark_primary bg-dark_primary text-white font-medium text-sm transition-all duration-300 hover:bg-transparent hover:text-dark_primary hover:-translate-y-0.5 hover:shadow-sm"
+                    >
+                      <MdOpenInNew size={16} />
+                      Lihat Project
+                    </a>
+                  ) : null}
+                  <Link
+                    to={`/projects/${i}`}
+                    className={`flex items-center gap-2 px-5 py-2.5 rounded-2xl border border-accent/30 bg-accent/10 text-accent font-medium text-sm cursor-pointer transition-all duration-300 hover:bg-dark_primary hover:text-white hover:-translate-y-0.5 hover:shadow-md shadow-sm ${!item.link ? "ml-auto" : ""}`}
+                  >
+                    <MdArrowRight size={16} />
+                    Lihat Detail
+                  </Link>
                 </div>
               </div>
-            </a>
+            </div>
           ))}
         </div>
 
@@ -151,11 +157,7 @@ const Projects = () => {
               <button
                 key={i}
                 onClick={() => scrollToPage(i)}
-                className={`h-3 rounded-full transition-all duration-300 ${
-                  activeIndex === i
-                    ? "w-10 bg-dark_primary"
-                    : "w-3 bg-slate-300 hover:bg-slate-400"
-                }`}
+                className={`h-3 rounded-full transition-all duration-300 ${activeIndex === i ? "w-10 bg-dark_primary" : "w-3 bg-slate-300 hover:bg-slate-400"}`}
               />
             ))}
           </div>

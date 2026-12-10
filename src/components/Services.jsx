@@ -1,4 +1,5 @@
 import { content } from "../Content";
+import { FaGraduationCap } from "react-icons/fa";
 
 const Services = () => {
   // Panggil data About Me dari content
@@ -21,18 +22,16 @@ const Services = () => {
 
         {/* Deskripsi */}
         <p
-          className="font-Poppins text-lg leading-relaxed max-w-3xl"
+          className="font-Poppins text-lg leading-relaxed text-justify max-w-[68rem]"
           data-aos="fade-right"
         >
           {aboutMe.description}
         </p>
 
         {/* Pendidikan (margin top disesuaikan karena statistik di atasnya dihapus) */}
-        <div className="mt-12 space-y-10" data-aos="fade-up">
+        <div className="mt-12 space-y-6" data-aos="fade-up">
           <div className="flex items-center gap-4">
-            <span className="w-10 h-10 flex items-center justify-center rounded-full bg-[#EAF2FA] text-[#D4AF37]">
-              🎓
-            </span>
+            <FaGraduationCap className="w-8 h-8 text-[#D4AF37]" />
 
             <h3 className="title">Pendidikan</h3>
           </div>

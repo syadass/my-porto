@@ -29,7 +29,7 @@ const Hireme = () => {
               data-aos-delay={i * 100}
               className="bg-bg_light_primary p-5 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition-all duration-300 flex flex-col sm:flex-row items-center sm:items-start gap-4 text-center sm:text-left min-h-[120px]"
             >
-              {/* Bagian Kiri: Ikon Piala/Awards */}
+              {/* Bagian Kiri: Ikon Piala/Penghargaan */}
               <div className="flex-shrink-0 bg-white shadow-sm text-slate-700 p-3.5 rounded-full flex items-center justify-center">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"

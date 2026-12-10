@@ -23,10 +23,16 @@
   --drop-shadow-primary: 0 10px 30px -10px rgba(74, 14, 14, 0.1);
 }
 
-/* 4. Pengaturan Container */
+/* 4. Pengaturan Container (responsif terhadap lebar layar) */
 @utility container {
   margin-inline: auto;
-  padding-inline: 4rem;
+  padding-inline: 1rem;
+  @media (min-width: 768px) {
+    padding-inline: 2rem;
+  }
+  @media (min-width: 1024px) {
+    padding-inline: 4rem;
+  }
 }
 
 /* 5. Base Styles */
@@ -57,7 +63,7 @@
 @layer utilities {
   .btn {
     /* Button dengan warna Maroon yang dominan */
-    @apply py-2.5 px-8 border-2 rounded-full border-accent bg-accent text-white hover:bg-transparent hover:text-accent transition-all duration-300 font-medium text-[0.95rem];
+    @apply py-2.5 px-8 border-2 rounded-2xl border-accent bg-accent text-white hover:bg-transparent hover:text-accent transition-all duration-300 font-medium text-[0.95rem];
   }
 
   .title {

@@ -3,17 +3,18 @@ import { useState, useEffect } from "react";
 // Memindahkan navItems ke luar komponen adalah praktik yang baik 
 // agar tidak dibuat ulang (re-render) setiap kali state berubah
 const navItems = [
-  { name: "Home", link: "#home" },
-  { name: "About", link: "#services" },
-  { name: "Skills", link: "#skills" },
-  { name: "Experiences", link: "#experience" },
-  { name: "Projects", link: "#projects" },
-  { name: "Awards", link: "#hireme" },
-  { name: "Contact", link: "#contact" },
+  { name: "Beranda", link: "#home" },
+  { name: "Tentang", link: "#services" },
+  { name: "Keterampilan", link: "#skills" },
+  { name: "Pengalaman", link: "#experience" },
+  { name: "Proyek", link: "#projects" },
+  { name: "Penghargaan", link: "#hireme" },
+  { name: "Kontak", link: "#contact" },
 ];
 
 const Navbar = () => {
   const [active, setActive] = useState(0);
+  const [mobileOpen, setMobileOpen] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -62,7 +63,38 @@ const Navbar = () => {
           Portofolio
         </a>
 
-        {/* Bagian Kanan: Menu Navigasi Teks */}
+        {/* Tombol Hamburger (hanya ditampilkan di mobile) */}
+        <button
+          onClick={() => setMobileOpen(!mobileOpen)}
+          className="md:hidden p-2 rounded-lg text-dark_primary hover:bg-slate-100 transition-all duration-300"
+          aria-label="Buka menu navigasi"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            className="h-6 w-6"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+          >
+            {mobileOpen ? (
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="2"
+                d="M6 18L18 6M6 6l12 12"
+              />
+            ) : (
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            )}
+          </svg>
+        </button>
+
+        {/* Bagian Kanan: Menu Navigasi Teks (Desktop) */}
         <nav className="hidden md:flex items-center gap-8">
           {navItems.map((item, i) => (
             <a
@@ -74,12 +106,33 @@ const Navbar = () => {
                 i === active
                   ? "text-dark_primary border-b-2 border-dark_primary pb-1" 
                   : "text-gray hover:text-dark_primary" 
-              }`}
-            >
+              }`}>
               {item.name}
             </a>
           ))}
         </nav>
+
+        {/* Menu Mobile (overlay) */}
+        {mobileOpen && (
+          <nav className="md:hidden absolute top-full left-0 w-full bg-white border-t border-slate-200 z-50">
+            <div className="container px-5 py-6 space-y-4">
+              {navItems.map((item, i) => (
+                <a
+                  key={i}
+                  href={item.link}
+                  onClick={() => {
+                    setActive(i);
+                    setMobileOpen(false);
+                  }}
+                  className={`block py-3 font-Poppins font-medium text-[0.95rem] transition-all duration-300 border-b border-slate-100/50 last:border-b-0 
+                  ${i === active ? "text-dark_primary" : "text-gray hover:text-dark_primary"}`}
+                >
+                  {item.name}
+                </a>
+              ))}
+            </div>
+          </nav>
+        )}
         
       </div>
     </header>

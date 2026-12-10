@@ -15,7 +15,7 @@ const Hero = () => {
         <div
           data-aos="slide-left"
           data-aos-delay="1200"
-          className="absolute h-full md:w-4/12 w-8/12 top-0 right-0 bg-primaryLinear bottom-0 -z-10"
+          className="absolute h-full md:w-4/12 w-8/12 top-0 right-0 bg-dark_primary bottom-0 -z-10"
         >
         </div>
 
@@ -37,17 +37,20 @@ const Hero = () => {
           <h2>{hero.title}</h2>
 
           {/* TOMBOL KUSTOM - Baris tombol flexbox dengan jarak seimbang */}
-          <div className="flex items-center justify-end gap-6 mt-6 md:mt-8">
-            <a href="#contact" className="btn inline-block">
-              Contact Me
+          <div className="flex w-full items-center gap-6 mt-6 md:mt-8">
+            <a
+              href="#contact"
+              className="flex-1 flex items-center justify-center px-5 py-2.5 rounded-2xl border border-dark_primary/40 bg-transparent text-dark_primary font-medium text-sm text-center transition-all duration-300 hover:bg-dark_primary hover:text-white hover:-translate-y-0.5"
+            >
+              Hubungi Saya
             </a>
 
             <a
               href={myCV}
               download="CV_Syada_Saleha.pdf"
-              className="btn inline-block"
+              className="flex-1 flex items-center justify-center px-5 py-2.5 rounded-2xl bg-dark_primary border border-dark_primary text-white font-medium text-sm text-center transition-all duration-300 hover:bg-transparent hover:text-dark_primary hover:-translate-y-0.5 hover:shadow-none"
             >
-              Download CV
+              Unduh CV
             </a>
           </div>
 

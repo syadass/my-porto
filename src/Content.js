@@ -20,12 +20,26 @@ import websocket from "./assets/images/Skills/websocket.png";
 import mqtt from "./assets/images/Skills/mqtt.png";
 import js from "./assets/images/Skills/js.png";
 import waktu from "./assets/images/Skills/waktu.png";
+import laravel from "./assets/images/Skills/laravel.png";
+import php from "./assets/images/Skills/php.png";
+import css from "./assets/images/Skills/css.png";
+import html from "./assets/images/Skills/html.png";
 
-import project1 from "./assets/images/Projects/img1.png";
 import project2 from "./assets/images/Projects/img2.png";
 import project3 from "./assets/images/Projects/img3.png";
 import project4 from "./assets/images/Projects/img4.png";
-import project5 from "./assets/images/Projects/img5.png"
+import projectFurnace from "./assets/images/Projects/furnace.png";
+import projectDesa from "./assets/images/Projects/desa-digital.png";
+import projectBersih from "./assets/images/Projects/bersihinkost.png";
+
+// Placeholder untuk project baru (ganti dengan file gambar asli nanti)
+import projectPortfolio from "./assets/images/Projects/img2.png";
+import projectAntrianRSI from "./assets/images/Projects/img3.png";
+import projectWebRSI2 from "./assets/images/Projects/img4.png";
+import projectPanduRSI2 from "./assets/images/Projects/img5.png";
+import projectEOffice from "./assets/images/Projects/img2.png";
+import projectDashboardPasien from "./assets/images/Projects/img3.png";
+import projectBookshelf from "./assets/images/Projects/img4.png";
 
 import Hireme_person from "./assets/images/Hireme/person.png";
 import Hireme_person2 from "./assets/images/Hireme/person2.png";
@@ -71,7 +85,7 @@ export const content = {
     },
   ],
   hero: {
-    title: "Fresh Graduate in Computer Engineering",
+    title: "Lulusan Baru Teknik Komputer",
     firstName: "SYADA",
     LastName: "SALEHA, S.T.",
     btnText: "Hubungi Saya",
@@ -88,10 +102,10 @@ export const content = {
     ],
   },
   skills: {
-    title: "Skills",
-    subtitle: "MY TOP SKILLS",
+    title: "Keterampilan",
+    subtitle: "KETERAMPILAN UTAMA SAYA",
     
-    // --- Kategori Hard Skills ---
+    // --- Kategori Keterampilan Teknis ---
     hard_skills: [
       {
         name: "Figma",
@@ -112,6 +126,26 @@ export const content = {
         name: "React.js",
         para: "Pengembangan Front-end",
         logo: reactjs,
+      },
+      {
+        name: "Laravel",
+        para: "Pengembangan Back-end PHP",
+        logo: laravel,
+      },
+      {
+        name: "PHP",
+        para: "Pemrograman Server-Side",
+        logo: php,
+      },
+      {
+        name: "CSS",
+        para: "Styling & Tampilan Web",
+        logo: css,
+      },
+      {
+        name: "HTML",
+        para: "Struktur Halaman Web",
+        logo: html,
       },
       {
         name: "Node.js",
@@ -160,7 +194,7 @@ export const content = {
       },
     ],
 
-    // --- Kategori Soft Skills ---
+    // --- Kategori Keterampilan Lunak ---
     soft_skills: [
       {
         name: "Komunikasi",
@@ -192,9 +226,9 @@ export const content = {
   }, // <--- Ini koma yang terlewat!
 
   aboutMe: {
-    title: "About Me",
-    subtitle: "GET TO KNOW ME",
-    description: "Lulusan S1 Teknik Komputer Universitas Diponegoro dengan IPK 3,91 yang memiliki kompetensi di bidang teknologi informasi, pengembangan aplikasi, dan pengelolaan basis data. Berpengalaman mengembangkan aplikasi berbasis web menggunakan Node.js, React.js, dan MySQL, serta mengimplementasikan sistem Internet of Things (IoT) dengan komunikasi data real-time menggunakan MQTT dan WebSocket. Memiliki kemampuan analitis, pemecahan masalah, komunikasi, serta kolaborasi tim yang didukung oleh pengalaman organisasi dan berbagai proyek akademik.",
+    title: "Tentang Saya",
+    subtitle: "KENAL LEBIH DALAM",
+    description: "Lulusan S1 Teknik Komputer Universitas Diponegoro dengan IPK 3,91/4,00 dan pengalaman dalam pengembangan aplikasi web serta perancangan antarmuka pengguna. Memiliki pemahaman mengenai Laravel, React.js, JavaScript, MySQL, dan pengembangan sistem berbasis web, didukung dengan pengalaman magang di bidang pengembangan aplikasi dan analisis kebutuhan sistem. Memiliki kemampuan komunikasi, kerja sama tim, dan pemecahan masalah yang dikembangkan melalui pengalaman organisasi dan kepemimpinan.",
     stats: [
       {
         count: "3.91",
@@ -220,15 +254,23 @@ export const content = {
     ],
   },
   Projects: {
-    title: "Projects",
-    subtitle: "FEATURED WORKS",
+    title: "Proyek",
+    subtitle: "KARYA UNGGULAN",
     project_content: [
       {
         title: "Sistem Web SCADA Furnace",
-        image: project1,
+        image: projectFurnace,
         desc: "Sistem web pemantauan dan komunikasi data real-time untuk furnace di laboratorium.",
-        link: "https://github.com/syadass",
-        tags: ["Node.js", "MQTT", "WebSocket"],
+        link: "https://capstone-monitoring.vercel.app/",
+        tags: ["Laravel", "PHP", "MySQL"],
+        frontendOnly: false,
+        detail: {
+          description: "Sistem web untuk pemantauan dan komunikasi data real-time furnace di laboratorium. Dibangun dengan Laravel, PHP, dan MySQL.",
+          about: "Proyek capstone monitoring furnace yang mengintegrasikan komunikasi data real-time untuk keperluan laboratorium.",
+          documentation: [],
+          techStack: ["Laravel", "PHP", "MySQL"],
+          role: "Full Stack Developer"
+        }
       },
       {
         title: "UI/UX Web Edukom",
@@ -236,6 +278,14 @@ export const content = {
         desc: "Desain antarmuka (UI/UX) platform edukasi teknologi untuk masyarakat menggunakan Figma.",
         link: "https://www.figma.com/design/8s13ZkaLFX3Zz6H8QqGQtU/EduKom-User?node-id=1-2&t=QQvWAXAccRR4QRLp-1",
         tags: ["Figma", "UI/UX"],
+        frontendOnly: false,
+        detail: {
+          description: "Desain antarmuka pengguna dan pengalaman pengguna untuk platform edukasi teknologi yang ditujukan untuk masyarakat umum.",
+          about: "Desain UI/UX yang difokuskan pada kemudahan akses informasi teknologi bagi masyarakat melalui platform web.",
+          documentation: [],
+          techStack: ["Figma", "UI/UX"],
+          role: "UI/UX Designer"
+        }
       },
       {
         title: "News App",
@@ -243,6 +293,14 @@ export const content = {
         desc: "Aplikasi mobile pembaca berita berbasis Android dengan integrasi RESTful API.",
         link: "https://github.com/syadass",
         tags: ["React Native", "Android", "RESTful API"],
+        frontendOnly: false,
+        detail: {
+          description: "Aplikasi mobile pembaca berita berbasis Android yang terintegrasi dengan RESTful API untuk mendapatkan data berita terbaru.",
+          about: "Aplikasi berita mobile yang memungkinkan pengguna membaca berita terkini dengan integrasi API.",
+          documentation: [],
+          techStack: ["React Native", "Android", "RESTful API"],
+          role: "Mobile Developer"
+        }
       },
       {
         title: "RecipeZ",
@@ -250,20 +308,162 @@ export const content = {
         desc: "Web pengelola resep makanan dan minuman.",
         link: "https://recipez-tim.vercel.app/",
         tags: ["React.js", "Tailwind CSS", "JavaScript"],
+        frontendOnly: false,
+        detail: {
+          description: "Website untuk mengelola resep makanan dan minuman dengan fitur pencarian dan kategorisasi resep.",
+          about: "Platform web yang membantu pengguna mencari dan mengelola resep masakan serta minuman favorit.",
+          documentation: [],
+          techStack: ["React.js", "Tailwind CSS", "JavaScript"],
+          role: "Frontend Developer"
+        }
       },
       {
         title: "Desa Digital",
-        image: project5,
+        image: projectDesa,
         desc: "Web pembuatan surat untuk kepentingan masyarakat desa.",
-        link: "https://recipez-tim.vercel.app/",
+        link: "https://suratdesa-demo.vercel.app/",
         tags: ["React.js", "Tailwind CSS"],
+        frontendOnly: false,
+        detail: {
+          description: "Sistem web pembuatan surat digital untuk kepentingan masyarakat desa, memudahkan administrasi surat keterangan.",
+          about: "Desa Digital adalah solusi administrasi desa berbasis web untuk pembuatan surat keterangan masyarakat secara digital.",
+          documentation: [],
+          techStack: ["React.js", "Tailwind CSS"],
+          role: "Frontend Developer"
+        }
+      },
+      {
+        title: "BersihInKost",
+        image: projectBersih,
+        desc: "Sistem web untuk mengelola bisnis kost dengan layanan pembersihan, dibangun dengan Laravel, PHP, HTML, dan MySQL.",
+        link: "https://bersihinkost-demo.vercel.app/",
+        tags: ["Laravel", "PHP", "HTML", "MySQL"],
+        frontendOnly: false,
+        detail: {
+          description: "Sistem manajemen bisnis kost dengan layanan pembersihan. Dibangun dengan Laravel, PHP, HTML, dan MySQL untuk mengelola kamar, penyewa, dan jadwal pembersihan.",
+          about: "BersihInKost adalah platform untuk mengelola bisnis kost sekaligus layanan kebersihan kamar bagi penyewa.",
+          documentation: [],
+          techStack: ["Laravel", "PHP", "HTML", "MySQL"],
+          role: "Full Stack Developer"
+        }
+      },
+      {
+        title: "Portofolio",
+        image: projectPortfolio,
+        desc: "Website portofolio pribadi yang menampilkan proyek, keterampilan, dan pengalaman kerja.",
+        link: null,
+        tags: ["React.js", "Tailwind CSS", "JavaScript"],
+        frontendOnly: false,
+        detail: {
+          description: "Website portofolio pribadi yang menampilkan daftar proyek, keterampilan teknis, pengalaman kerja, organisasi, dan informasi kontak.",
+          about: "Portofolio digital yang dibangun sebagai representasi kemampuan dan pengalaman dalam pengembangan aplikasi web.",
+          documentation: [],
+          techStack: ["React.js", "Tailwind CSS", "JavaScript"],
+          role: "Full Stack Developer"
+        }
+      },
+      {
+        title: "Sistem Antrian RSI Muhammadiyah 2 Kendal",
+        image: projectAntrianRSI,
+        desc: "Sistem antrian pasien untuk RSI Muhammadiyah 2 Kendal. Saya hanya menangani frontend saja.",
+        link: null,
+        tags: ["Laravel", "PHP", "HTML", "CSS"],
+        frontendOnly: true,
+        detail: {
+          description: "Sistem antrian pasien yang dirancang untuk RSI Muhammadiyah 2 Kendal guna mengatur alur antrian pasien secara terstruktur.",
+          about: "Proyek sistem antrian di lingkungan RSI Muhammadiyah 2 Kendal. Dalam proyek ini, saya hanya bertanggung jawab pada pengembangan antarmuka pengguna (frontend).",
+          documentation: [],
+          techStack: ["Laravel", "PHP", "HTML", "CSS"],
+          role: "Frontend Developer"
+        }
+      },
+      {
+        title: "Melengkapi Web RSI 2",
+        image: projectWebRSI2,
+        desc: "Pengembangan dan penyelesaian fitur-fitur pada website RSI 2. Saya hanya menangani frontend saja.",
+        link: null,
+        tags: ["Laravel", "PHP", "HTML", "CSS"],
+        frontendOnly: true,
+        detail: {
+          description: "Pengerjaan penyelesaian fitur-fitur yang belum selesai pada website RSI 2, termasuk perbaikan antarmuka dan tambahan halaman.",
+          about: "Proyek pelengkapan fitur website RSI 2. Saya hanya menangani bagian frontend dalam pengembangan dan penyelesaian fitur ini.",
+          documentation: [],
+          techStack: ["Laravel", "PHP", "HTML", "CSS"],
+          role: "Frontend Developer"
+        }
+      },
+      {
+        title: "PANDU RSI2",
+        image: projectPanduRSI2,
+        desc: "Sistem PANDU RSI2. Saya hanya menangani frontend saja.",
+        link: null,
+        tags: ["Laravel", "PHP", "HTML", "CSS"],
+        frontendOnly: true,
+        detail: {
+          description: "Sistem PANDU RSI2 untuk keperluan internal RSI Muhammadiyah 2 Kendal.",
+          about: "Proyek sistem PANDU RSI2. Saya bertanggung jawab hanya pada pengembangan antarmuka pengguna (frontend).",
+          documentation: [],
+          techStack: ["Laravel", "PHP", "HTML", "CSS"],
+          role: "Frontend Developer"
+        }
+      },
+      {
+        title: "E-Office",
+        image: projectEOffice,
+        desc: "Sistem E-Office untuk administrasi kantor digital.",
+        link: null,
+        tags: ["Laravel", "PHP", "HTML", "CSS"],
+        frontendOnly: false,
+        detail: {
+          description: "Sistem administrasi kantor berbasis web (E-Office) untuk mengelola surat, dokumen, dan workflow instansi.",
+          about: "E-Office adalah solusi transformasi digital administrasi kantor yang mencakup manajemen surat dan dokumen secara terpadu.",
+          documentation: [],
+          techStack: ["Laravel", "PHP", "HTML", "CSS"],
+          role: "Full Stack Developer"
+        }
+      },
+      {
+        title: "Dashboard pemantauan pasien",
+        image: projectDashboardPasien,
+        desc: "Dashboard untuk pemantauan kondisi pasien secara real-time. Saya hanya menangani frontend saja.",
+        link: null,
+        tags: ["Laravel", "PHP", "HTML", "CSS"],
+        frontendOnly: true,
+        detail: {
+          description: "Dashboard web untuk pemantauan kondisi pasien secara real-time oleh petugas medis.",
+          about: "Sistem dashboard pemantauan pasien yang menyajikan informasi kondisi pasien secara menyeluruh bagi petugas kesehatan. Saya hanya menangani bagian frontend.",
+          documentation: [],
+          techStack: ["Laravel", "PHP", "HTML", "CSS"],
+          role: "Frontend Developer"
+        }
+      },
+      {
+        title: "Bookshelf",
+        image: projectBookshelf,
+        desc: "Aplikasi pengelola rak buku digital.",
+        link: null,
+        tags: ["Laravel", "PHP", "HTML", "CSS"],
+        frontendOnly: false,
+        detail: {
+          description: "Aplikasi web untuk mengelola koleksi buku digital dengan fitur pencarian, kategorisasi, dan pencatatan bacaan.",
+          about: "Bookshelf adalah aplikasi manajemen rak buku digital yang membantu pengguna mencatat dan mengelola koleksi buku miliknya.",
+          documentation: [],
+          techStack: ["Laravel", "PHP", "HTML", "CSS"],
+          role: "Full Stack Developer"
+        }
       },
     ],
   },
   Experience: {
-    title: "Experiences",
-    subtitle: "PROFESSIONAL JOURNEY", 
+    title: "Pengalaman",
+    subtitle: "PERJALANAN PROFESI", 
     work: [
+      {
+        title: "Programmer IT (Maganghub Kementerian Ketenagakerjaan)",
+        company: "RSI Muhammadiyah 2 Kendal",
+        year: "September 2026 – Sekarang",
+        desc: "• Mengembangkan dan memperbarui frontend sistem dan website berbasis laravel sesuai dengan kebutuhan.\n• Merancang dan menyesuaikan antarmuka pengguna sesuai dengan kebutuhan sistem.\n• Melakukan pengujian, perbaikan fitur, dan pemeliharaan sistem."
+      },
       {
         title: "Staff E-Government (Magang)",
         company: "Dinas Komunikasi dan Informatika Kab. Pekalongan",
@@ -273,17 +473,17 @@ export const content = {
       {
         title: "Tutor Privat",
         company: "Pekerja Lepas",
-        year: "Jan 2024 - Sekarang",
+        year: "Januari 2024 - September 2026",
         desc: "• Mengelola bimbingan belajar mandiri untuk 10+ siswa SD dan SMP.\n• Merancang materi pembelajaran terpersonalisasi."
-      },
+      }
+    ],
+    organization: [
       {
         title: "Social Media Content Writer",
         company: "Yayasan Traditional Games Returns",
         year: "2022 - 2023",
         desc: "• Menyusun brief konten edukatif secara rutin setiap bulan.\n• Melakukan riset topik untuk menjaga relevansi konten."
-      }
-    ],
-    organization: [
+      },
       {
         title: "Kepala Bidang Annisa",
         company: "UPK Kerohanian Islam Izzati Fakultas Teknik",
@@ -305,8 +505,8 @@ export const content = {
     ]
   },
   Hireme: {
-    title: "Awards",
-    subtitle: "HONORS & AWARDS", 
+    title: "Penghargaan",
+    subtitle: "PENGHARGAAN & PRESTASI", 
     awards_list: [
       {
         name: "Juara 2 Karya Tulis Ilmiah Al Qur'an",
@@ -326,8 +526,8 @@ export const content = {
     ]
   },
   Contact: {
-    title: "Contact Me",
-    subtitle: "GET IN TOUCH",
+    title: "Hubungi Saya",
+    subtitle: "HUBUNGI KAMI",
     social_media: [
       {
         text: "syadasaleha04@gmail.com",
@@ -342,7 +542,7 @@ export const content = {
       {
         text: "Syada Saleha",
         icon: BsLinkedin,
-        link: "https://www.linkedin.com/in/syada-saleha-4443b93a8/",
+        link: "https://www.linkedin.com/in/syada-saleha-st/",
       },
       {
         text: "syadass",

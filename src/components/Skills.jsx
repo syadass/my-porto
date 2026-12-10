@@ -18,10 +18,10 @@ const Skills = () => {
             {skills.subtitle}
           </h4>
         </div>
-        <br />
-
-        {/* Layout Vertikal (Hard Skills di atas, Soft Skills di bawah) */}
-        <div className="flex flex-col gap-14 mt-6 max-w-5xl mx-auto">
+        
+        {/* Layout Vertikal (Keterampilan Teknis di atas, Keterampilan Lunak di bawah) */}
+        {/* gap-14 diubah menjadi gap-8 agar jarak antara Hard Skill dan Soft Skill lebih rapat */}
+        <div className="flex flex-col gap-8 mt-4 max-w-5xl mx-auto">
           
           {/* --- BAGIAN HARD SKILLS --- */}
           <div>
@@ -30,7 +30,7 @@ const Skills = () => {
               data-aos="fade-right" 
               className="text-2xl font-Inria font-bold text-dark_primary mb-6 text-left"
             >
-              Hard Skills
+              Keterampilan Teknis
             </h3>
             
             {/* Isi Skill (Center) */}
@@ -39,8 +39,8 @@ const Skills = () => {
                 <div
                   key={`hard-${i}`}
                   data-aos="fade-up"
-                  data-aos-delay={(i % 5) * 100} // Delay singkat agar cepat muncul
-                  data-aos-offset="0" // Agar baris bawah langsung terlihat
+                  data-aos-delay={(i % 5) * 100} 
+                  data-aos-offset="0" 
                   className="bg-white group flex w-fit items-center gap-3 rounded-2xl border-2 border-slate-200 py-3 px-5 hover:border-[#D4AF37] hover:shadow-sm transition-all duration-300"
                 >
                   <img
@@ -63,7 +63,7 @@ const Skills = () => {
               data-aos="fade-right" 
               className="text-2xl font-Inria font-bold text-dark_primary mb-6 text-left"
             >
-              Soft Skills
+              Keterampilan Lunak
             </h3>
             
             {/* Isi Skill (Center) */}
@@ -72,8 +72,8 @@ const Skills = () => {
                 <div
                   key={`soft-${i}`}
                   data-aos="fade-up"
-                  data-aos-delay={(i % 5) * 100} // Delay singkat agar cepat muncul
-                  data-aos-offset="0" // Agar baris bawah langsung terlihat
+                  data-aos-delay={(i % 5) * 100} 
+                  data-aos-offset="0" 
                   className="bg-white group flex w-fit items-center gap-3 rounded-2xl border-2 border-slate-200 py-3 px-5 hover:border-[#D4AF37] hover:shadow-sm transition-all duration-300"
                 >
                   <img

@@ -1,4 +1,5 @@
 import { content } from "../Content";
+import { TbBriefcase, TbHeartHandshake } from "react-icons/tb";
 
 const Testimonials = () => {
   // Panggil data Experience dari content
@@ -21,13 +22,13 @@ const Testimonials = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 mt-4">
 
           {/* KOLOM KIRI: Pengalaman Kerja */}
-          <div data-aos="fade-up">
+          <div data-aos="fade-up" className="h-full">
             <h3 className="text-2xl font-Inria font-bold text-dark_primary mb-8 flex items-center gap-3">
-              💼 Pengalaman Kerja
+              <TbBriefcase className="w-6 h-6 text-dark_primary" /> Pengalaman Kerja
             </h3>
 
             {/* Garis vertikal timeline dengan warna emas */}
-            <div className="flex flex-col gap-6 border-l-2 border-[#D4AF37] ml-3 pl-8">
+            <div className="flex flex-col gap-4 h-full border-l-2 border-[#D4AF37] ml-3 pl-8">
               {Experience.work.map((item, i) => (
                 <div key={i} className="relative">
                   {/* Titik (Dot) Timeline */}
@@ -51,13 +52,13 @@ const Testimonials = () => {
           </div>
 
           {/* KOLOM KANAN: Pengalaman Organisasi */}
-          <div data-aos="fade-up" data-aos-delay="200">
+          <div data-aos="fade-up" data-aos-delay="200" className="h-full md:pl-8">
             <h3 className="text-2xl font-Inria font-bold text-dark_primary mb-8 flex items-center gap-3">
-              🤝 Pengalaman Organisasi
+              <TbHeartHandshake className="w-6 h-6 text-dark_primary" /> Pengalaman Organisasi
             </h3>
 
             {/* Garis vertikal timeline dengan warna emas */}
-            <div className="flex flex-col gap-6 border-l-2 border-[#D4AF37] ml-3 pl-8">
+            <div className="flex flex-col gap-6 h-full border-l-2 border-[#D4AF37] ml-3 pl-8">
               {Experience.organization.map((item, i) => (
                 <div key={i} className="relative">
                   {/* Titik (Dot) Timeline */}
